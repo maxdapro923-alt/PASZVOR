@@ -1,0 +1,14 @@
+# Compiled binaries and Windows resource objects
+*.exe
+*.res
+*.o
+*.obj
+
+# Local encrypted vault and master passkey hash (NEVER commit these)
+master.key
+vault.dat
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
